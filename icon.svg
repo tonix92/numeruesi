@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#1240e0"/>
+  <g transform="translate(256 300)">
+    <ellipse cx="0" cy="70" rx="150" ry="46" fill="#9a6a12"/>
+    <rect x="-150" y="-10" width="300" height="80" fill="#9a6a12"/>
+    <ellipse cx="0" cy="-10" rx="150" ry="46" fill="#e0b43a"/>
+    <ellipse cx="0" cy="-10" rx="104" ry="31" fill="none" stroke="#9a6a12" stroke-width="10"/>
+    <ellipse cx="0" cy="-76" rx="150" ry="46" fill="#e0b43a" stroke="#9a6a12" stroke-width="8"/>
+    <ellipse cx="0" cy="-142" rx="150" ry="46" fill="#f2cf5a" stroke="#9a6a12" stroke-width="8"/>
+    <text x="0" y="-126" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="58" fill="#9a6a12">€</text>
+  </g>
+</svg>
